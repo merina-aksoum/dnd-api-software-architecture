@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c2abc4be-02ce-4598-8430-f2e440fab376" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/lobby archi/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/lobby archi/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lobby archi/src/Lobby/api/LobbyNotFoundExceptionMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/lobby archi/src/Lobby/api/LobbyNotFoundExceptionMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lobby archi/src/Lobby/application/Exception/AlreadyInLobbyException.java" beforeDir="false" afterPath="$PROJECT_DIR$/lobby archi/src/Lobby/application/Exception/AlreadyInLobbyException.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Exception" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.000000103595429" />
+      <entry key="M10" value="1.0020577214834103" />
+      <entry key="M15" value="1.0719908564575402" />
+      <entry key="M30" value="4.149722940060826" />
+      <entry key="H1" value="28.762652699597037" />
+      <entry key="H2" value="108.37389234261914" />
+      <entry key="H4" value="258.9727730362728" />
+      <entry key="D1" value="673.9221958162635" />
+      <entry key="W1" value="816.6966251061428" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="4.496914842985708E-269" />
+      <entry key="S30" value="9.898785287429099E-90" />
+      <entry key="S60" value="7.290775345089154E-45" />
+      <entry key="M2" value="2.0619152564806553E-22" />
+      <entry key="M5" value="6.820022737171161E-9" />
+      <entry key="M10" value="2.5310699036620334E-4" />
+      <entry key="M15" value="0.009022497655915656" />
+      <entry key="M30" value="0.36033218958685814" />
+      <entry key="H1" value="2.766937737847425" />
+      <entry key="H2" value="10.29960391012999" />
+      <entry key="H4" value="27.190820966936638" />
+      <entry key="D1" value="83.85511735529077" />
+      <entry key="W1" value="104.91891621055309" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.5664419426478993" />
+      <entry key="MS500" value="0.8925469714729767" />
+      <entry key="S2" value="0.9719809879813525" />
+      <entry key="S5" value="0.9886967534288051" />
+      <entry key="S10" value="0.9943323153899832" />
+      <entry key="S30" value="0.99810719133248" />
+      <entry key="S60" value="0.9990531474013182" />
+      <entry key="M2" value="0.9995264615813422" />
+      <entry key="M5" value="0.9998106679462337" />
+      <entry key="M10" value="1.0022122541688656" />
+      <entry key="M15" value="1.0808408586893716" />
+      <entry key="M30" value="4.507077206367703" />
+      <entry key="H1" value="31.51673559815545" />
+      <entry key="H2" value="118.65154466893058" />
+      <entry key="H4" value="286.1402336623494" />
+      <entry key="D1" value="757.7684638789275" />
+      <entry key="W1" value="921.6140470568896" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Jb4xleORkV0DsgeEy6llNXqs7s" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/01-create-lobby&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/lynnv/OneDrive - Cégep Marie-Victorin/Session 3/Architecture de logiciel/github/dnd-api-software-architecture/lobby&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="Lobby.domain.exception" />
+      <recent name="Lobby.api" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\lynnv\OneDrive - Cégep Marie-Victorin\Session 3\Architecture de logiciel\github\dnd-api-software-architecture\lobby\lobby archi" />
+      <recent name="C:\Users\lynnv\OneDrive - Cégep Marie-Victorin\Session 3\Architecture de logiciel\github\dnd-api-software-architecture\lobby\inventaire\src" />
+      <recent name="C:\Users\lynnv\OneDrive - Cégep Marie-Victorin\Session 3\Architecture de logiciel\github\dnd-api-software-architecture\lobby\inventaire\src\Lobby\application" />
+      <recent name="C:\Users\lynnv\OneDrive - Cégep Marie-Victorin\Session 3\Architecture de logiciel\github\dnd-api-software-architecture\lobby\inventaire\src\Lobby\Others" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c2abc4be-02ce-4598-8430-f2e440fab376" name="Changes" comment="" />
+      <created>1789916683066</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1789916683066</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

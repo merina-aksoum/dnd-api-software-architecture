@@ -6,7 +6,9 @@ import org.glassfish.jersey.server.ServerProperties;
 
 public final class ApplicationContext {
 
-    private ApplicationContext() {}
+    private ApplicationContext() {
+
+    }
 
     public static ResourceConfig createResourceConfig() {
         ResourceConfig resourceConfig =

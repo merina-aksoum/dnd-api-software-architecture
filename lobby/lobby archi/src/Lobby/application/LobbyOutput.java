@@ -1,6 +1,10 @@
 package Lobby.application;
 
-public record LobbyOutput (
+import java.util.List;
+
+public record LobbyOutput(
         String lobbyId,
         int capacity,
-        String status) {}
+        String status,
+        int availableSeats,
+        List<LobbyPlayerOutput> players) {}

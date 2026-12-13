@@ -1,6 +1,7 @@
 package Lobby.api;
 
 import Lobby.api.dto.GetLobbyResponse;
+import Lobby.api.dto.LobbyPlayerResponse;
 import Lobby.application.LobbyOutput;
 
 public class LobbyResponseMapper {
@@ -8,6 +9,10 @@ public class LobbyResponseMapper {
         return new GetLobbyResponse(
                 lobby.lobbyId(),
                 lobby.capacity(),
-                lobby.status());
+                lobby.status(),
+                lobby.availableSeats(),
+                lobby.players().stream()
+                        .map(p -> new LobbyPlayerResponse(p.id(), p.username()))
+                        .toList());
     }
 }

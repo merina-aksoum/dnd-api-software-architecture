@@ -7,7 +7,10 @@ public class LobbyOutputMapper {
         return new LobbyOutput(
                 lobby.lobbyId().value(),
                 lobby.capacity().value(),
-                lobby.status().toString()
-        );
+                lobby.status().name(),
+                lobby.availableSeats(),
+                lobby.players().stream()
+                        .map(p -> new LobbyPlayerOutput(p.id(), p.username()))
+                        .toList());
     }
 }

@@ -1,7 +1,14 @@
 package Lobby.domain.exception;
 
-public class LobbyFullException extends RuntimeException {
-    public LobbyFullException() {
-        super("The lobby is full");
+import Lobby.domain.LobbyId;
+
+public class LobbyFullException extends LobbyException {
+    public LobbyFullException(LobbyId lobbyId) {
+        super("Le lobby " + lobbyId.value() + " est plein.");
+    }
+
+    @Override
+    public String errorCode() {
+        return "LOBBY_FULL";
     }
 }

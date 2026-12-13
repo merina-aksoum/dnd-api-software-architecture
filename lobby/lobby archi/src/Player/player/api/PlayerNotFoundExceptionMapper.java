@@ -1,17 +1,15 @@
-package Lobby.api;
+package player.api;
 
-import Lobby.domain.Lobby;
-import Lobby.domain.exception.LobbyNotFoundException;
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import jakarta.ws.rs.ext.ExceptionMapper;
 import jakarta.ws.rs.ext.Provider;
+import player.domain.exception.PlayerNotFoundException;
 
 @Provider
-public class LobbyNotFoundExceptionMapper implements ExceptionMapper<LobbyNotFoundException> {
-
+public class PlayerNotFoundExceptionMapper implements ExceptionMapper<PlayerNotFoundException> {
     @Override
-    public Response toResponse(LobbyNotFoundException exception) {
+    public Response toResponse(PlayerNotFoundException exception) {
         return Response.status(Response.Status.NOT_FOUND)
                 .type(MediaType.TEXT_PLAIN)
                 .entity(exception.getMessage())
