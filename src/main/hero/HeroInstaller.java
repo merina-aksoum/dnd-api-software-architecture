@@ -1,7 +1,8 @@
 package main.hero;
 
-import main.hero.api.Hero;
-import main.hero.api.HeroNotFoundExceptionMapper;
+import main.hero.domain.Hero;
+import main.hero.api.HeroNameTakenExceptionMapper;
+import main.hero.api.InvalidHeroNameExceptionMapper;
 import main.hero.application.CreateHeroUseCase;
 import main.hero.application.GetHeroUseCase;
 import main.hero.application.HeroOutputMapper;
@@ -25,8 +26,8 @@ public class HeroInstaller {
         CreateHeroUseCase createHeroUseCase = new CreateHeroUseCase(
                 new HeroFactory(), heroRepository, outputMapper);
         GetHeroUseCase getHeroUseCase = new GetHeroUseCase(heroRepository, outputMapper);
-        resourceConfig.register(new HeroExceptionMapper());
-        resourceConfig.register(new HeroNotFoundExceptionMapper());
+        resourceConfig.register(new HeroNameTakenExceptionMapper());
+        resourceConfig.register(new InvalidHeroNameExceptionMapper());
     }
 
     public GetHeroUseCase getHeroUseCase() {return getHeroUseCase; }
