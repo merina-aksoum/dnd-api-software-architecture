@@ -7,6 +7,8 @@ import static player.domain.fixtures.UsernameFixture.aUsername;
 
 import player.domain.*;
 
+import java.util.ArrayList;
+
 public class PlayerBuilder {
     private PlayerId playerId = aPlayerId();
     private Username username = aUsername();
@@ -39,6 +41,6 @@ public class PlayerBuilder {
 
     public Player build() {
         return new Player(
-                playerId, username, password, email);
+                playerId, username, email,password, new ArrayList<>());
     }
 }
