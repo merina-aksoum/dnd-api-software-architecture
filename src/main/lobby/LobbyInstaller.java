@@ -33,7 +33,7 @@ public class LobbyInstaller {
         GetLobbyUseCase getLobbyUseCase = new GetLobbyUseCase(lobbyRepository, lobbyOutputMapper);
         GetLobbiesUseCase getLobbiesUseCase = new GetLobbiesUseCase(lobbyRepository, lobbiesOutputMapper);
         JoinLobbyUseCase joinLobbyUseCase = new JoinLobbyUseCase(lobbyRepository, playerGateway, lobbyOutputMapper);
-        LeaveLobbyUseCase leaveLobbyUseCase = new LeaveLobbyUseCase();
+        LeaveLobbyUseCase leaveLobbyUseCase = new LeaveLobbyUseCase(lobbyRepository);
 
         resourceConfig.register(
                 new LobbyResource(
