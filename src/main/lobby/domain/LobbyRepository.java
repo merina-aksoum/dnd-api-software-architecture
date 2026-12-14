@@ -1,4 +1,4 @@
-package main.lobby.domain;
+package lobby.domain;
 
 import java.util.List;
 

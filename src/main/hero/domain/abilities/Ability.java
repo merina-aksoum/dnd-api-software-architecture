@@ -1,6 +1,6 @@
-package main.hero.domain.abilities;
+package hero.domain.abilities;
 
-import main.hero.domain.exceptions.InvalidAbilityValueException;
+import hero.domain.exceptions.InvalidAbilityValueException;
 
 public class Ability {
 

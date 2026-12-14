@@ -1,4 +1,4 @@
-package main.hero.application;
+package hero.application;
 
 public record GetHeroQuery(String heroId, String playerId) {
 }

@@ -1,6 +1,6 @@
-package main.lobby.application;
+package lobby.application;
 
-import main.lobby.domain.Lobby;
+import lobby.domain.Lobby;
 
 import java.util.List;
 
@@ -10,7 +10,6 @@ public class LobbyOutputMapper {
                 lobby.lobbyId().value(),
                 lobby.status().toString(),
                 lobby.players(),
-                lobby.capacity().value() - lobby.playerCount()
-        );
+                lobby.capacity().value() - lobby.playerCount());
     }
 }

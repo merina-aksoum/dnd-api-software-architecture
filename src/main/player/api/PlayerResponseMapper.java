@@ -1,14 +1,13 @@
-package main.player.api;
+package player.api;
 
-import main.player.api.dto.GetPlayerResponse;
-import main.player.application.PlayerOutput;
+import player.api.dto.GetPlayerResponse;
+import player.application.PlayerOutput;
 
 public class PlayerResponseMapper {
     public GetPlayerResponse toResponse(PlayerOutput player) {
         return new GetPlayerResponse(
                 player.id(),
                 player.username(),
-                player.email()
-        );
+                player.email());
     }
 }

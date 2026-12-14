@@ -1,12 +1,11 @@
-package main.lobby.application;
+package lobby.application;
 
-
-import main.lobby.domain.Lobby;
-import main.lobby.domain.LobbyId;
-import main.lobby.domain.LobbyPlayer;
-import main.lobby.domain.LobbyRepository;
-import main.lobby.domain.PlayerGateway;
-import main.player.domain.PlayerId;
+import lobby.domain.Lobby;
+import lobby.domain.LobbyId;
+import lobby.domain.LobbyPlayer;
+import lobby.domain.LobbyRepository;
+import lobby.domain.PlayerGateway;
+import player.domain.PlayerId;
 
 public class JoinLobbyUseCase {
     private final LobbyRepository repository;
@@ -28,7 +27,7 @@ public class JoinLobbyUseCase {
 
         Lobby lobby = repository.fetchById(lobbyId);
 
-        //exception checking
+        // exception checking
 
         LobbyPlayer player = gateway.getLobbyPlayer(playerId);
         lobby.join(player);

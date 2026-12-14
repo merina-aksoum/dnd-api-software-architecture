@@ -1,5 +1,4 @@
-package main.lobby.api;
-
+package lobby.api;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
@@ -8,8 +7,8 @@ import jakarta.ws.rs.core.Context;
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import jakarta.ws.rs.core.UriInfo;
-import main.lobby.api.dto.CreateLobbyRequest;
-import main.lobby.application.*;
+import lobby.api.dto.CreateLobbyRequest;
+import lobby.application.*;
 
 import java.net.URI;
 import java.util.List;
@@ -87,8 +86,7 @@ public class LobbyResource {
     public Response leaveLobby(
             @HeaderParam("Player") @NotNull String connectedPlayerId,
             @PathParam("lobbyId") @NotNull String lobbyId,
-            @PathParam("playerId") @NotNull String playerId
-    ) {
+            @PathParam("playerId") @NotNull String playerId) {
         LeaveLobbyCommand command = new LeaveLobbyCommand(lobbyId, playerId, connectedPlayerId);
         leaveLobbyUseCase.execute(command);
         return Response.noContent().build();

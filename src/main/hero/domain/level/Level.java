@@ -1,4 +1,4 @@
-package main.hero.domain.level;
+package hero.domain.level;
 
 public class Level {
 
@@ -13,6 +13,5 @@ public class Level {
     public int value() {
         return level;
     }
-
 
 }

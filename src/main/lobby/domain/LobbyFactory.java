@@ -1,4 +1,4 @@
-package main.lobby.domain;
+package lobby.domain;
 
 import java.util.ArrayList;
 
@@ -11,7 +11,7 @@ public class LobbyFactory {
         return new Lobby(
                 LobbyId.generate(),
                 LobbyStatus.STARTED,
-                null, //TODO: host id
+                null, // TODO: host id
                 new Capacity(capacity),
                 new ArrayList<>());
     }

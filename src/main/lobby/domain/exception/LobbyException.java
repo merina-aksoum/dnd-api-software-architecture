@@ -1,4 +1,4 @@
-package main.lobby.domain.exception;
+package lobby.domain.exception;
 
 public abstract class LobbyException extends RuntimeException {
 

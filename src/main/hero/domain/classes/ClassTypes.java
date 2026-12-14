@@ -1,4 +1,4 @@
-package main.hero.domain.classes;
+package hero.domain.classes;
 
 public enum ClassTypes {
 

@@ -1,4 +1,4 @@
-package main.hero.domain.exceptions;
+package hero.domain.exceptions;
 
 public class NameAlreadyTakenException extends RuntimeException {
     public NameAlreadyTakenException(String name) {

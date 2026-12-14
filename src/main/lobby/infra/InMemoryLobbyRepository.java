@@ -1,6 +1,6 @@
-package main.lobby.infra;
+package lobby.infra;
 
-import main.lobby.domain.*;
+import lobby.domain.*;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -14,11 +14,11 @@ public class InMemoryLobbyRepository implements LobbyRepository {
     private final PlayerGateway playerGateway;
     private final LobbyPersistenceMapper persistenceMapper;
 
-
     public InMemoryLobbyRepository(LobbyPersistenceMapper persistenceMapper, PlayerGateway playerGateway) {
         this.persistenceMapper = persistenceMapper;
         this.playerGateway = playerGateway;
     }
+
     @Override
     public void save(Lobby lobby) {
         LobbyPersistenceModel model = persistenceMapper.toPersistence(lobby);

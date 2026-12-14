@@ -1,5 +1,5 @@
-package main.player.application;
+package player.application;
 
 public record GetPlayerQuery(
-        String playerId) {
+                String playerId) {
 }

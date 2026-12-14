@@ -1,7 +1,7 @@
-package main.hero.api;
+package hero.api;
 
-import main.hero.api.dto.GetHeroResponse;
-import main.hero.application.HeroOutput;
+import hero.api.dto.GetHeroResponse;
+import hero.application.HeroOutput;
 
 public class HeroResponseMapper {
     public GetHeroResponse toResponse(HeroOutput hero) {
@@ -19,7 +19,6 @@ public class HeroResponseMapper {
                 hero.charisma(),
                 hero.wisdom(),
                 hero.race(),
-                hero.heroClass()
-        );
+                hero.heroClass());
     }
 }

@@ -1,10 +1,10 @@
-package main.config;
+package config;
 
-import main.hero.HeroInstaller;
-import main.lobby.LobbyInstaller;
+import hero.HeroInstaller;
+import lobby.LobbyInstaller;
 import org.glassfish.jersey.server.ResourceConfig;
 import org.glassfish.jersey.server.ServerProperties;
-import main.player.PlayerInstaller;
+import player.PlayerInstaller;
 
 public final class ApplicationContext {
 
@@ -21,7 +21,6 @@ public final class ApplicationContext {
                 playerInstaller.getPlayersUseCase(),
                 playerInstaller.getPlayerUseCase());
         lobbyInstaller.install(resourceConfig);
-
 
         return resourceConfig;
     }

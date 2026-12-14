@@ -1,15 +1,15 @@
-package main.player;
+package player;
 
-import main.player.api.*;
+import player.api.*;
 import org.glassfish.jersey.server.ResourceConfig;
-import main.player.application.PlayerOutputMapper;
-import main.player.application.CreatePlayerUseCase;
-import main.player.application.GetPlayerUseCase;
-import main.player.application.GetPlayersUseCase;
-import main.player.domain.PlayerFactory;
-import main.player.domain.PlayerRepository;
-import main.player.infra.InMemoryPlayerRepository;
-import main.player.infra.PlayerPersistenceMapper;
+import player.application.PlayerOutputMapper;
+import player.application.CreatePlayerUseCase;
+import player.application.GetPlayerUseCase;
+import player.application.GetPlayersUseCase;
+import player.domain.PlayerFactory;
+import player.domain.PlayerRepository;
+import player.infra.InMemoryPlayerRepository;
+import player.infra.PlayerPersistenceMapper;
 
 public class PlayerInstaller {
     private final PlayerRepository playerRepository;
@@ -24,23 +24,24 @@ public class PlayerInstaller {
         this.getPlayersUseCase = new GetPlayersUseCase(playerRepository, outputMapper);
     }
 
-    public GetPlayerUseCase getPlayerUseCase() { return getPlayerUseCase; }
+    public GetPlayerUseCase getPlayerUseCase() {
+        return getPlayerUseCase;
+    }
 
-    public GetPlayersUseCase getPlayersUseCase() { return getPlayersUseCase; }
+    public GetPlayersUseCase getPlayersUseCase() {
+        return getPlayersUseCase;
+    }
 
     public void install(ResourceConfig resourceConfig) {
         CreatePlayerUseCase createPlayerUseCase = new CreatePlayerUseCase(
-                new PlayerFactory(), playerRepository, outputMapper
-        );
+                new PlayerFactory(), playerRepository, outputMapper);
 
         resourceConfig.register(
                 new PlayerResource(
                         createPlayerUseCase,
                         new CreatePlayerRequestMapper(),
                         getPlayerUseCase,
-                        new PlayerResponseMapper()
-                )
-        );
+                        new PlayerResponseMapper()));
 
         resourceConfig.register(new InvalidRequestExceptionMapper());
         resourceConfig.register(new UsernameAlreadyTakenExceptionMapper());

@@ -1,9 +1,8 @@
-package main.lobby.application;
+package lobby.application;
 
 public record LobbiesOutput(
-        String id,
-        String hostId,
-        int playerCount,
-        int maxPlayers
-) {
+                String id,
+                String hostId,
+                int playerCount,
+                int maxPlayers) {
 }

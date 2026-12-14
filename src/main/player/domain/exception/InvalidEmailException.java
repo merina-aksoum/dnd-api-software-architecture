@@ -1,4 +1,4 @@
-package main.player.domain.exception;
+package player.domain.exception;
 
 public class InvalidEmailException extends InvalidRequestException {
     public InvalidEmailException(String value) {

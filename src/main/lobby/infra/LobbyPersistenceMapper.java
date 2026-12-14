@@ -1,9 +1,8 @@
-package main.lobby.infra;
+package lobby.infra;
 
-
-import main.lobby.domain.*;
-import main.lobby.domain.Lobby.*;
-import main.player.domain.PlayerId;
+import lobby.domain.*;
+import lobby.domain.Lobby.*;
+import player.domain.PlayerId;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -27,8 +26,7 @@ public class LobbyPersistenceMapper {
                 LobbyStatus.valueOf(model.state()),
                 new PlayerId(model.hostId()),
                 new Capacity(model.capacity()),
-                players
-        );
+                players);
     }
 
     public LobbyOverview toOverview(LobbyPersistenceModel model) {
@@ -36,7 +34,6 @@ public class LobbyPersistenceMapper {
                 new LobbyId(model.lobbyId()),
                 new PlayerId(model.hostId()),
                 model.capacity() - model.players().size(),
-                new Capacity(model.capacity())
-        );
+                new Capacity(model.capacity()));
     }
 }

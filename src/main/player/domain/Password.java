@@ -1,9 +1,9 @@
-package main.player.domain;
+package player.domain;
 
 import java.util.Objects;
 
-import main.player.domain.exception.EmptyFieldException;
-import main.player.domain.exception.PasswordTooShortException;
+import player.domain.exception.EmptyFieldException;
+import player.domain.exception.PasswordTooShortException;
 
 public record Password(String value) {
     public Password {

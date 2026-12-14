@@ -1,7 +1,7 @@
-package main.player.application;
+package player.application;
 
-import main.player.domain.HeroId;
-import main.player.domain.Player;
+import player.domain.HeroId;
+import player.domain.Player;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,10 +1,10 @@
-package main.player.domain;
+package player.domain;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-import main.player.domain.exception.EmptyFieldException;
-import main.player.domain.exception.InvalidUsernameException;
+import player.domain.exception.EmptyFieldException;
+import player.domain.exception.InvalidUsernameException;
 
 public record Username(String value) {
     public Username {

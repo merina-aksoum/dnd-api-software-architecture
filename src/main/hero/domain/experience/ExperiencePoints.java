@@ -1,4 +1,4 @@
-package main.hero.domain.experience;
+package hero.domain.experience;
 
 public class ExperiencePoints {
 

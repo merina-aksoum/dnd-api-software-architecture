@@ -1,9 +1,9 @@
-package main.player.application;
+package player.application;
 
-import main.player.domain.PlayerId;
-import main.player.domain.PlayerRepository;
-import main.player.domain.Player;
-import main.player.domain.exception.PlayerNotFoundException;
+import player.domain.PlayerId;
+import player.domain.PlayerRepository;
+import player.domain.Player;
+import player.domain.exception.PlayerNotFoundException;
 
 public class GetPlayerUseCase {
 

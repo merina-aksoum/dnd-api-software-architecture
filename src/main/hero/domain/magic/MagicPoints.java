@@ -1,4 +1,4 @@
-package main.hero.domain.magic;
+package hero.domain.magic;
 
 public class MagicPoints {
     private int currentMP;

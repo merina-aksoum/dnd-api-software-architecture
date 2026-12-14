@@ -1,7 +1,7 @@
-package main.player.api.dto;
+package player.api.dto;
 
-public record GetPlayerResponse (
-        String id,
-        String username,
-        String email
-) {}
+public record GetPlayerResponse(
+                String id,
+                String username,
+                String email) {
+}

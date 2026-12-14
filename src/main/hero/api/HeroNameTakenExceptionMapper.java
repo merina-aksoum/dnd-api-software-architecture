@@ -1,9 +1,9 @@
-package main.hero.api;
+package hero.api;
 
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import jakarta.ws.rs.ext.ExceptionMapper;
-import main.hero.domain.exceptions.NameAlreadyTakenException;
+import hero.domain.exceptions.NameAlreadyTakenException;
 
 import java.util.Map;
 

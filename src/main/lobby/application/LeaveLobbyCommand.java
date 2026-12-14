@@ -1,9 +1,8 @@
-package main.lobby.application;
+package lobby.application;
 
 public record LeaveLobbyCommand(
-        String lobbyId,
-        String playerId,
-        String connectedPlayerId
-) {
+                String lobbyId,
+                String playerId,
+                String connectedPlayerId) {
 
 }

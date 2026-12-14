@@ -1,10 +1,9 @@
-package main.lobby.application;
+package lobby.application;
 
-
-import main.lobby.domain.Lobby;
-import main.lobby.domain.LobbyId;
-import main.lobby.domain.LobbyRepository;
-import main.player.domain.PlayerId;
+import lobby.domain.Lobby;
+import lobby.domain.LobbyId;
+import lobby.domain.LobbyRepository;
+import player.domain.PlayerId;
 
 public class LeaveLobbyUseCase {
 
@@ -20,7 +19,7 @@ public class LeaveLobbyUseCase {
         PlayerId playerId = new PlayerId(command.playerId());
         PlayerId connectedPlayerId = new PlayerId(command.connectedPlayerId());
 
-        //exception checking
+        // exception checking
 
         Lobby lobby = repository.fetchById(lobbyId);
         lobby.leave(playerId);

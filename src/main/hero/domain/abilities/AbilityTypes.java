@@ -1,4 +1,4 @@
-package main.hero.domain.abilities;
+package hero.domain.abilities;
 
 public enum AbilityTypes {
     STRENGTH,

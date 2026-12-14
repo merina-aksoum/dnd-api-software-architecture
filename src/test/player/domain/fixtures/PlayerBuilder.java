@@ -1,11 +1,11 @@
-package test.player.domain.fixtures;
+package player.domain.fixtures;
 
-import static test.player.domain.fixtures.EmailFixture.aEmail;
-import static test.player.domain.fixtures.PasswordFixture.aPassword;
-import static test.player.domain.fixtures.PlayerIdFixture.aPlayerId;
-import static test.player.domain.fixtures.UsernameFixture.aUsername;
+import static player.domain.fixtures.EmailFixture.aEmail;
+import static player.domain.fixtures.PasswordFixture.aPassword;
+import static player.domain.fixtures.PlayerIdFixture.aPlayerId;
+import static player.domain.fixtures.UsernameFixture.aUsername;
 
-import main.player.domain.*;
+import player.domain.*;
 
 public class PlayerBuilder {
     private PlayerId playerId = aPlayerId();
@@ -13,7 +13,9 @@ public class PlayerBuilder {
     private Email email = aEmail();
     private Password password = aPassword();
 
-    public static PlayerBuilder aPlayer() {return new PlayerBuilder();}
+    public static PlayerBuilder aPlayer() {
+        return new PlayerBuilder();
+    }
 
     public PlayerBuilder withId(PlayerId playerId) {
         this.playerId = playerId;
@@ -37,7 +39,6 @@ public class PlayerBuilder {
 
     public Player build() {
         return new Player(
-            playerId, username, password, email
-        );
+                playerId, username, password, email);
     }
 }

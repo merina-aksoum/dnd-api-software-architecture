@@ -1,8 +1,8 @@
-package main.player.application;
+package player.application;
 
-import main.player.domain.Player;
-import main.player.domain.PlayerId;
-import main.player.domain.PlayerRepository;
+import player.domain.Player;
+import player.domain.PlayerId;
+import player.domain.PlayerRepository;
 
 import java.util.ArrayList;
 import java.util.List;

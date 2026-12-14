@@ -1,7 +1,7 @@
-package main.hero.api;
+package hero.api;
 
-import main.hero.api.dto.CreateHeroRequest;
-import main.hero.application.CreateHeroCommand;
+import hero.api.dto.CreateHeroRequest;
+import hero.application.CreateHeroCommand;
 
 public class CreateHeroRequestMapper {
 
@@ -16,7 +16,6 @@ public class CreateHeroRequestMapper {
                 request.wisdom(),
                 request.charisma(),
                 request.race(),
-                request.heroClass()
-        );
+                request.heroClass());
     }
 }

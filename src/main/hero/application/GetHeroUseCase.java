@@ -1,7 +1,7 @@
-package main.hero.application;
+package hero.application;
 
-import main.hero.domain.Hero;
-import main.hero.domain.HeroRepository;
+import hero.domain.Hero;
+import hero.domain.HeroRepository;
 
 import java.util.UUID;
 
@@ -17,7 +17,7 @@ public class GetHeroUseCase {
 
     public HeroOutput execute(GetHeroQuery query) {
         UUID heroId = UUID.fromString(query.heroId());
-        //TODO: complete playerID once player implementation is complete
+        // TODO: complete playerID once player implementation is complete
         Hero hero = heroRepository.fetchById(heroId);
         return outputMapper.toOutput(hero);
     }

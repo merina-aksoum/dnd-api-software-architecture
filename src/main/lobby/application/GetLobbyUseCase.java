@@ -1,15 +1,15 @@
-package main.lobby.application;
+package lobby.application;
 
-import main.lobby.domain.Lobby;
-import main.lobby.domain.LobbyId;
-import main.lobby.domain.LobbyRepository;
+import lobby.domain.Lobby;
+import lobby.domain.LobbyId;
+import lobby.domain.LobbyRepository;
 
 public class GetLobbyUseCase {
     private final LobbyRepository lobbyRepository;
     private final LobbyOutputMapper outputMapper;
 
     public GetLobbyUseCase(LobbyRepository lobbyRepository,
-                           LobbyOutputMapper outputMapper) {
+            LobbyOutputMapper outputMapper) {
         this.lobbyRepository = lobbyRepository;
         this.outputMapper = outputMapper;
     }

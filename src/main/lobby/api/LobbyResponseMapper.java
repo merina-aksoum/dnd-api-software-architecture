@@ -1,8 +1,7 @@
-package main.lobby.api;
+package lobby.api;
 
-
-import main.lobby.api.dto.GetLobbyResponse;
-import main.lobby.application.LobbyOutput;
+import lobby.api.dto.GetLobbyResponse;
+import lobby.application.LobbyOutput;
 
 public class LobbyResponseMapper {
     public GetLobbyResponse toResponse(LobbyOutput lobby) {

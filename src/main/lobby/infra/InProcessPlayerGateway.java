@@ -1,14 +1,14 @@
-package main.lobby.infra;
+package lobby.infra;
 
-import main.lobby.domain.HeroOverview;
-import main.lobby.domain.LobbyPlayer;
-import main.lobby.domain.PlayerGateway;
-import main.player.application.GetPlayerQuery;
-import main.player.application.GetPlayerUseCase;
-import main.player.application.GetPlayersQuery;
-import main.player.application.GetPlayersUseCase;
-import main.player.application.PlayerOutput;
-import main.player.domain.PlayerId;
+import lobby.domain.HeroOverview;
+import lobby.domain.LobbyPlayer;
+import lobby.domain.PlayerGateway;
+import player.application.GetPlayerQuery;
+import player.application.GetPlayerUseCase;
+import player.application.GetPlayersQuery;
+import player.application.GetPlayersUseCase;
+import player.application.PlayerOutput;
+import player.domain.PlayerId;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -50,7 +50,7 @@ public class InProcessPlayerGateway implements PlayerGateway {
     private LobbyPlayer toLobbyPlayer(PlayerOutput player) {
         List<HeroOverview> heroes = new ArrayList<>();
         for (String heroId : player.heroIds()) {
-            heroes.add(new HeroOverview(heroId)); //TODO: COMPLETE WITH HERO REPRESENTATION (name, class...)
+            heroes.add(new HeroOverview(heroId)); // TODO: COMPLETE WITH HERO REPRESENTATION (name, class...)
         }
         return new LobbyPlayer(player.id(), player.username(), heroes);
     }

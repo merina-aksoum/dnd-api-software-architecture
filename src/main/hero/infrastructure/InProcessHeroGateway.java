@@ -1,4 +1,4 @@
-package main.hero.infrastructure;
+package hero.infrastructure;
 
 public class InProcessHeroGateway {
 }

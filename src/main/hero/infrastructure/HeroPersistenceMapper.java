@@ -1,16 +1,16 @@
-package main.hero.infrastructure;
+package hero.infrastructure;
 
-import main.hero.domain.Hero;
-import main.hero.domain.HeroFactory;
-import main.hero.domain.abilities.Ability;
-import main.hero.domain.abilities.AbilityTypes;
-import main.hero.domain.classes.ClassTypes;
-import main.hero.domain.experience.ExperiencePoints;
-import main.hero.domain.health.HealthPoints;
-import main.hero.domain.level.Level;
-import main.hero.domain.magic.MagicPoints;
-import main.hero.domain.name.Name;
-import main.hero.domain.races.RaceTypes;
+import hero.domain.Hero;
+import hero.domain.HeroFactory;
+import hero.domain.abilities.Ability;
+import hero.domain.abilities.AbilityTypes;
+import hero.domain.classes.ClassTypes;
+import hero.domain.experience.ExperiencePoints;
+import hero.domain.health.HealthPoints;
+import hero.domain.level.Level;
+import hero.domain.magic.MagicPoints;
+import hero.domain.name.Name;
+import hero.domain.races.RaceTypes;
 
 import java.util.UUID;
 
@@ -31,17 +31,16 @@ public class HeroPersistenceMapper {
                 hero.wisdom(),
                 hero.charisma(),
                 hero.raceValue(),
-                hero.heroClassValue()
-        );
+                hero.heroClassValue());
     }
-    
+
     public Hero toDomain(HeroPersistenceModel model) {
         HeroFactory factory = new HeroFactory();
 
         return new Hero(
                 UUID.fromString(model.id()),
                 new Level(model.level()),
-                new ExperiencePoints(1, 1), //PLACEHOLDER
+                new ExperiencePoints(1, 1), // PLACEHOLDER
                 new HealthPoints(1),
                 new MagicPoints(1),
                 new Name("whatever"),
@@ -52,10 +51,7 @@ public class HeroPersistenceMapper {
                 new Ability(AbilityTypes.STRENGTH, 3, 6),
                 new Ability(AbilityTypes.STRENGTH, 3, 6),
                 RaceTypes.valueOf(model.race()),
-                ClassTypes.valueOf(model.heroClass())
-        );
-
+                ClassTypes.valueOf(model.heroClass()));
 
     }
 }
-

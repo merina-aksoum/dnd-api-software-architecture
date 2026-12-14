@@ -1,8 +1,7 @@
-package main.lobby.api;
+package lobby.api;
 
-
-import main.lobby.api.dto.CreateLobbyRequest;
-import main.lobby.application.CreateLobbyCommand;
+import lobby.api.dto.CreateLobbyRequest;
+import lobby.application.CreateLobbyCommand;
 
 public class CreateLobbyRequestMapper {
 

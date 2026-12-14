@@ -1,4 +1,4 @@
-package main.player.application;
+package player.application;
 
 import java.util.List;
 

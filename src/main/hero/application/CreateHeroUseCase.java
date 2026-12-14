@@ -1,8 +1,8 @@
-package main.hero.application;
+package hero.application;
 
-import main.hero.domain.HeroFactory;
-import main.hero.domain.HeroRepository;
-import main.hero.domain.Hero;
+import hero.domain.HeroFactory;
+import hero.domain.HeroRepository;
+import hero.domain.Hero;
 
 public class CreateHeroUseCase {
     private HeroFactory heroFactory;
@@ -26,8 +26,7 @@ public class CreateHeroUseCase {
                 command.charisma(),
                 command.race(),
                 command.heroClass(),
-                heroRepository
-        );
+                heroRepository);
 
         heroRepository.save(hero);
         return outputMapper.toOutput(hero);

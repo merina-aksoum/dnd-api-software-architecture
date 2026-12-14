@@ -1,10 +1,10 @@
-package main.lobby.api;
+package lobby.api;
 
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import jakarta.ws.rs.ext.ExceptionMapper;
 import jakarta.ws.rs.ext.Provider;
-import main.lobby.domain.exception.LobbyNotFoundException;
+import lobby.domain.exception.LobbyNotFoundException;
 
 @Provider
 public class LobbyNotFoundExceptionMapper implements ExceptionMapper<LobbyNotFoundException> {

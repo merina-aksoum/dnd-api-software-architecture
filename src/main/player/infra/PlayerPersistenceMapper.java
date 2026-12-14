@@ -1,6 +1,6 @@
-package main.player.infra;
+package player.infra;
 
-import main.player.domain.*;
+import player.domain.*;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -16,8 +16,7 @@ public class PlayerPersistenceMapper {
                 player.username().value(),
                 player.password().value(),
                 player.email().value(),
-                heroIds
-        );
+                heroIds);
     }
 
     public Player toDomain(PlayerPersistenceModel model) {

@@ -1,10 +1,10 @@
-package main.player.application;
+package player.application;
 
 import java.util.List;
 
 public record PlayerOutput(
-        String id,
-        String username,
-        String email,
-        List<String> heroIds) {
+                String id,
+                String username,
+                String email,
+                List<String> heroIds) {
 }

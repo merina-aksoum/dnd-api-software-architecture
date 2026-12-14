@@ -1,4 +1,5 @@
-package main.player.domain.exception;
+package player.domain.exception;
+
 
 public class InvalidUsernameException extends InvalidRequestException {
     public InvalidUsernameException() {

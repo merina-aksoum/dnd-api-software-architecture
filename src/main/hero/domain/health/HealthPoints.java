@@ -1,4 +1,4 @@
-package main.hero.domain.health;
+package hero.domain.health;
 
 public class HealthPoints {
 

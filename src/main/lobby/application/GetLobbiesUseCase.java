@@ -1,7 +1,7 @@
-package main.lobby.application;
+package lobby.application;
 
-import main.lobby.domain.LobbyOverview;
-import main.lobby.domain.LobbyRepository;
+import lobby.domain.LobbyOverview;
+import lobby.domain.LobbyRepository;
 
 import java.util.List;
 
@@ -10,7 +10,7 @@ public class GetLobbiesUseCase {
     private final LobbiesOutputMapper outputMapper;
 
     public GetLobbiesUseCase(LobbyRepository lobbyRepository,
-                             LobbiesOutputMapper outputMapper) {
+            LobbiesOutputMapper outputMapper) {
         this.lobbyRepository = lobbyRepository;
         this.outputMapper = outputMapper;
     }

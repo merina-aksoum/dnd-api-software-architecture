@@ -1,4 +1,4 @@
-package main.hero.domain;
+package hero.domain;
 
 public interface HeroGateway {
 }

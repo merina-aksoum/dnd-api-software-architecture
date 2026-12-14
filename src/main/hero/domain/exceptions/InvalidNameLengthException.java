@@ -1,4 +1,4 @@
-package main.hero.domain.exceptions;
+package hero.domain.exceptions;
 
 public class InvalidNameLengthException extends InvalidNameException {
     public InvalidNameLengthException() {

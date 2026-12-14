@@ -1,7 +1,6 @@
-package main.lobby.application;
+package lobby.application;
 
 public record JoinLobbyCommand(
-        String lobbyId,
-        String playerId
-) {
+                String lobbyId,
+                String playerId) {
 }

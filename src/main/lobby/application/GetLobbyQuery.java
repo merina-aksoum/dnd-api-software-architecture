@@ -1,4 +1,4 @@
-package main.lobby.application;
+package lobby.application;
 
 public record GetLobbyQuery(String lobbyId) {
 }

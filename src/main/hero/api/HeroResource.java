@@ -1,7 +1,7 @@
-package main.hero.api;
+package hero.api;
 
-import main.hero.api.dto.CreateHeroRequest;
-import main.hero.application.*;
+import hero.api.dto.CreateHeroRequest;
+import hero.application.*;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 import jakarta.ws.rs.*;
@@ -22,7 +22,8 @@ public class HeroResource {
     private final GetHeroUseCase getHeroUseCase;
     private final HeroResponseMapper responseMapper;
 
-    public HeroResource(CreateHeroUseCase createHeroUseCase, CreateHeroRequestMapper requestMapper, GetHeroUseCase getHeroUseCase, HeroResponseMapper responseMapper) {
+    public HeroResource(CreateHeroUseCase createHeroUseCase, CreateHeroRequestMapper requestMapper,
+            GetHeroUseCase getHeroUseCase, HeroResponseMapper responseMapper) {
         this.createHeroUseCase = createHeroUseCase;
         this.requestMapper = requestMapper;
         this.getHeroUseCase = getHeroUseCase;
@@ -33,8 +34,7 @@ public class HeroResource {
     public Response createHero(
             @HeaderParam("Player") @NotNull String playerId,
             @NotNull @Valid CreateHeroRequest request,
-            @Context UriInfo uriInfo
-            ) {
+            @Context UriInfo uriInfo) {
         CreateHeroCommand command = requestMapper.toCommand(playerId, request);
         HeroOutput hero = createHeroUseCase.execute(command);
         URI location = uriInfo.getAbsolutePathBuilder().path(hero.id()).build();
@@ -49,5 +49,3 @@ public class HeroResource {
         return Response.ok(responseMapper.toResponse(hero)).build();
     }
 }
-
-

@@ -1,15 +1,15 @@
-package main.hero;
+package hero;
 
-import main.hero.domain.Hero;
-import main.hero.api.HeroNameTakenExceptionMapper;
-import main.hero.api.InvalidHeroNameExceptionMapper;
-import main.hero.application.CreateHeroUseCase;
-import main.hero.application.GetHeroUseCase;
-import main.hero.application.HeroOutputMapper;
-import main.hero.domain.HeroFactory;
-import main.hero.domain.HeroRepository;
-import main.hero.infrastructure.HeroPersistenceMapper;
-import main.hero.infrastructure.InMemoryHeroRepository;
+import hero.domain.Hero;
+import hero.api.HeroNameTakenExceptionMapper;
+import hero.api.InvalidHeroNameExceptionMapper;
+import hero.application.CreateHeroUseCase;
+import hero.application.GetHeroUseCase;
+import hero.application.HeroOutputMapper;
+import hero.domain.HeroFactory;
+import hero.domain.HeroRepository;
+import hero.infrastructure.HeroPersistenceMapper;
+import hero.infrastructure.InMemoryHeroRepository;
 import org.glassfish.jersey.server.ResourceConfig;
 
 public class HeroInstaller {
@@ -18,7 +18,7 @@ public class HeroInstaller {
 
     public HeroInstaller() {
         this.heroRepository = new InMemoryHeroRepository(new HeroPersistenceMapper());
-        this.getHeroUseCase = new GetHeroUseCase(heroRepository, new HeroOutputMapper()); //output mapper
+        this.getHeroUseCase = new GetHeroUseCase(heroRepository, new HeroOutputMapper()); // output mapper
     }
 
     public void install(ResourceConfig resourceConfig) {
@@ -30,6 +30,8 @@ public class HeroInstaller {
         resourceConfig.register(new InvalidHeroNameExceptionMapper());
     }
 
-    public GetHeroUseCase getHeroUseCase() {return getHeroUseCase; }
+    public GetHeroUseCase getHeroUseCase() {
+        return getHeroUseCase;
+    }
 
 }

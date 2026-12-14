@@ -1,7 +1,7 @@
-package main.player.application;
+package player.application;
 
 public record CreatePlayerCommand(
-                String username,
-                String password,
-                String email) {
+        String username,
+        String password,
+        String email) {
 }

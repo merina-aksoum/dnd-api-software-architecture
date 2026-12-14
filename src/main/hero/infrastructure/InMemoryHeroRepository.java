@@ -1,8 +1,8 @@
-package main.hero.infrastructure;
+package hero.infrastructure;
 
-import main.hero.domain.Hero;
-import main.hero.domain.HeroRepository;
-import main.hero.domain.name.Name;
+import hero.domain.Hero;
+import hero.domain.HeroRepository;
+import hero.domain.name.Name;
 
 import java.util.Collection;
 import java.util.Map;

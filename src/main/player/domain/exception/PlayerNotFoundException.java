@@ -1,6 +1,6 @@
-package main.player.domain.exception;
+package player.domain.exception;
 
-import main.player.domain.PlayerId;
+import player.domain.PlayerId;
 
 public class PlayerNotFoundException extends RuntimeException {
     public PlayerNotFoundException(PlayerId id) {

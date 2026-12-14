@@ -1,6 +1,6 @@
-package main.hero.application;
+package hero.application;
 
-import main.hero.domain.Hero;
+import hero.domain.Hero;
 
 public class HeroOutputMapper {
     public HeroOutput toOutput(Hero hero) {
@@ -18,7 +18,6 @@ public class HeroOutputMapper {
                 hero.wisdom(),
                 hero.charisma(),
                 hero.raceValue(),
-                hero.heroClassValue()
-        );
+                hero.heroClassValue());
     }
 }

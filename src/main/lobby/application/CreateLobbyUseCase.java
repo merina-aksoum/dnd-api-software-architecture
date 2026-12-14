@@ -1,10 +1,9 @@
-package main.lobby.application;
+package lobby.application;
 
-
-import main.lobby.domain.Lobby;
-import main.lobby.domain.LobbyFactory;
-import main.lobby.domain.LobbyRepository;
-import main.lobby.domain.PlayerGateway;
+import lobby.domain.Lobby;
+import lobby.domain.LobbyFactory;
+import lobby.domain.LobbyRepository;
+import lobby.domain.PlayerGateway;
 
 public class CreateLobbyUseCase {
     private final LobbyRepository lobbyRepository;
@@ -12,8 +11,8 @@ public class CreateLobbyUseCase {
     private final LobbyOutputMapper lobbyOutputMapper;
 
     public CreateLobbyUseCase(LobbyRepository lobbyRepository,
-                              LobbyFactory lobbyFactory,
-                              LobbyOutputMapper lobbyOutputMapper) {
+            LobbyFactory lobbyFactory,
+            LobbyOutputMapper lobbyOutputMapper) {
         this.lobbyRepository = lobbyRepository;
         this.lobbyFactory = lobbyFactory;
         this.lobbyOutputMapper = lobbyOutputMapper;

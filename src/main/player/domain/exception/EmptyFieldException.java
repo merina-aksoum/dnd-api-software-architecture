@@ -1,4 +1,4 @@
-package main.player.domain.exception;
+package player.domain.exception;
 
 public class EmptyFieldException extends InvalidRequestException {
     public EmptyFieldException(String fieldName) {

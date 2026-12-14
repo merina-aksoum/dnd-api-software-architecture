@@ -1,4 +1,4 @@
-package main.player.domain;
+package player.domain;
 
 import java.util.Objects;
 import java.util.List;
@@ -16,8 +16,7 @@ public class Player {
             Username username,
             Email email,
             Password password,
-            List<HeroId> heroes
-    ) {
+            List<HeroId> heroes) {
         this.id = Objects.requireNonNull(id);
         this.username = Objects.requireNonNull(username);
         this.email = Objects.requireNonNull(email);
@@ -41,5 +40,7 @@ public class Player {
         return email;
     }
 
-    public List<HeroId> heroes() { return heroes; }
+    public List<HeroId> heroes() {
+        return heroes;
+    }
 }

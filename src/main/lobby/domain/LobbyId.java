@@ -1,9 +1,9 @@
-package main.lobby.domain;
+package lobby.domain;
 
 import java.util.Objects;
 import java.util.UUID;
 
-public record LobbyId (String value){
+public record LobbyId(String value) {
     public LobbyId {
         Objects.requireNonNull(value);
     }

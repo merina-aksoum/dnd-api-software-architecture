@@ -1,4 +1,4 @@
-package main.hero.domain.abilities;
+package hero.domain.abilities;
 
 public class Abilities {
 
@@ -33,14 +33,14 @@ public class Abilities {
         return charisma;
     }
 
-    public Abilities(Ability strength, Ability dexterity, Ability constitution, Ability intelligence, Ability wisdom, Ability charisma) {
+    public Abilities(Ability strength, Ability dexterity, Ability constitution, Ability intelligence, Ability wisdom,
+            Ability charisma) {
         this.strength = strength;
         this.dexterity = dexterity;
         this.constitution = constitution;
         this.intelligence = intelligence;
         this.wisdom = wisdom;
         this.charisma = charisma;
-
 
     }
 }

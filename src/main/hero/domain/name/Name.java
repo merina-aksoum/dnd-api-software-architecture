@@ -1,9 +1,9 @@
-package main.hero.domain.name;
+package hero.domain.name;
 
-import main.hero.domain.HeroRepository;
-import main.hero.domain.exceptions.InvalidNameFormatException;
-import main.hero.domain.exceptions.InvalidNameLengthException;
-import main.hero.domain.exceptions.NameAlreadyTakenException;
+import hero.domain.HeroRepository;
+import hero.domain.exceptions.InvalidNameFormatException;
+import hero.domain.exceptions.InvalidNameLengthException;
+import hero.domain.exceptions.NameAlreadyTakenException;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;

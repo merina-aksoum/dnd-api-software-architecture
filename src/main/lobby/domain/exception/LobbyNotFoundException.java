@@ -1,7 +1,6 @@
-package main.lobby.domain.exception;
+package lobby.domain.exception;
 
-
-import main.lobby.domain.LobbyId;
+import lobby.domain.LobbyId;
 
 public class LobbyNotFoundException extends LobbyException {
     public LobbyNotFoundException(LobbyId lobbyId) {
