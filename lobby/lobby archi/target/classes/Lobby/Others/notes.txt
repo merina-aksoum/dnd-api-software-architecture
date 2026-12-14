@@ -15,3 +15,6 @@ En tant que programmeur, je veux créer un lobby afin de commencer une partie
 - Maximum 4 players can join the lobby
 - Once the adventure is done, it is stopped
 -
+
+
+.Default =  default value for any uninitialized object reference
