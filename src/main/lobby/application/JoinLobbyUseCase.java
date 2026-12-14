@@ -3,6 +3,7 @@ package main.lobby.application;
 
 import main.lobby.domain.Lobby;
 import main.lobby.domain.LobbyId;
+import main.lobby.domain.LobbyPlayer;
 import main.lobby.domain.LobbyRepository;
 import main.lobby.domain.PlayerGateway;
 import main.player.domain.PlayerId;

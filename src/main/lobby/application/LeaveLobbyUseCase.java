@@ -10,6 +10,10 @@ public class LeaveLobbyUseCase {
 
     private final LobbyRepository repository;
 
+    public LeaveLobbyUseCase(LobbyRepository repository) {
+        this.repository = repository;
+    }
+
     public void execute(LeaveLobbyCommand command) {
 
         LobbyId lobbyId = new LobbyId(command.lobbyId());

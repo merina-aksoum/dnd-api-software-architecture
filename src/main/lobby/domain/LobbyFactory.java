@@ -1,5 +1,7 @@
 package main.lobby.domain;
 
+import java.util.ArrayList;
+
 public class LobbyFactory {
     public Lobby create(
             String lobbyId,
@@ -8,7 +10,9 @@ public class LobbyFactory {
 
         return new Lobby(
                 LobbyId.generate(),
+                LobbyStatus.STARTED,
+                null, //TODO: host id
                 new Capacity(capacity),
-                LobbyStatus.STARTED);
+                new ArrayList<>());
     }
 }
