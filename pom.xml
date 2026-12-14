@@ -154,7 +154,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.1.1</version>
                 <configuration>
-                    <mainClass>src.Main</mainClass>
+                    <mainClass>src.main.Main</mainClass>
                 </configuration>
             </plugin>
         </plugins>
