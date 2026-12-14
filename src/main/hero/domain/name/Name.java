@@ -31,6 +31,10 @@ public class Name {
         this.name = name;
     }
 
+    public Name(String name) {
+        this.name = name;
+    }
+
     private boolean isValidName(String name) {
         Pattern pattern = Pattern.compile("^[a-zA-Z\\s]+$");
         Matcher matcher = pattern.matcher(name);

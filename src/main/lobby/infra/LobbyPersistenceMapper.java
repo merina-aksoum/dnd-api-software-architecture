@@ -4,15 +4,20 @@ package main.lobby.infra;
 import main.lobby.domain.*;
 import main.lobby.domain.Lobby.*;
 import main.player.domain.PlayerId;
+import java.util.ArrayList;
 import java.util.List;
 
 public class LobbyPersistenceMapper {
     public LobbyPersistenceModel toPersistence(Lobby lobby) {
+        List<PlayerId> playerIds = new ArrayList<>();
+        for (LobbyPlayer player : lobby.players()) {
+            playerIds.add(new PlayerId(player.id()));
+        }
         return new LobbyPersistenceModel(
                 lobby.lobbyId().value(),
                 lobby.status().toString(),
                 lobby.hostId().value(),
-                lobby.players(),
+                playerIds,
                 lobby.capacity().value());
     }
 

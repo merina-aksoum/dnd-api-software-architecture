@@ -1,4 +1,6 @@
 package main.player.application;
 
-public class GetPlayersQuery {
+import java.util.List;
+
+public record GetPlayersQuery(List<String> playerIds) {
 }

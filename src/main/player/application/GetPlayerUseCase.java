@@ -6,13 +6,11 @@ import main.player.domain.Player;
 import main.player.domain.exception.PlayerNotFoundException;
 
 public class GetPlayerUseCase {
+
     private final PlayerRepository playerRepository;
     private final PlayerOutputMapper outputMapper;
 
-    public GetPlayerUseCase(
-            PlayerRepository playerRepository,
-            PlayerOutputMapper outputMapper
-    ) {
+    public GetPlayerUseCase(PlayerRepository playerRepository, PlayerOutputMapper outputMapper) {
         this.playerRepository = playerRepository;
         this.outputMapper = outputMapper;
     }

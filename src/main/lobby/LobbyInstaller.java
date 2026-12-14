@@ -14,17 +14,16 @@ import org.glassfish.jersey.server.ResourceConfig;
 
 public class LobbyInstaller {
 
-    private final GetPlayerUseCase getPlayerUseCase;
-    private final GetPlayersUseCase getPlayersUseCase;
+    private final PlayerGateway playerGateway;
+    private final LobbyRepository lobbyRepository;
 
-    public LobbyInstaller(GetPlayerUseCase getPlayerUseCase, GetPlayersUseCase getPlayersUseCase) {
-        this.getPlayersUseCase = getPlayersUseCase;
-        this.getPlayerUseCase = getPlayerUseCase;
+    public LobbyInstaller(GetPlayersUseCase getPlayersUseCase, GetPlayerUseCase getPlayerUseCase) {
+        this.playerGateway = new InProcessPlayerGateway(getPlayersUseCase, getPlayerUseCase);
+        this.lobbyRepository = new InMemoryLobbyRepository(new LobbyPersistenceMapper(), playerGateway);
     }
 
     public void install(ResourceConfig resourceConfig) {
-        PlayerGateway playerGateway = new InProcessPlayerGateway(getPlayersUseCase, getPlayerUseCase);
-        LobbyRepository lobbyRepository = new InMemoryLobbyRepository(new LobbyPersistenceMapper(), playerGateway);
+
         LobbyOutputMapper lobbyOutputMapper = new LobbyOutputMapper();
         LobbiesOutputMapper lobbiesOutputMapper = new LobbiesOutputMapper();
         LobbyFactory lobbyFactory = new LobbyFactory();
