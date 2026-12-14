@@ -25,7 +25,8 @@ public class CreateHeroUseCase {
                 command.wisdom(),
                 command.charisma(),
                 command.race(),
-                command.heroClass()
+                command.heroClass(),
+                heroRepository
         );
 
         heroRepository.save(hero);

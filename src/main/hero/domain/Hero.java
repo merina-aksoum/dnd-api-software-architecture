@@ -9,19 +9,23 @@ import main.hero.domain.name.Name;
 
 import main.hero.domain.abilities.Ability;
 import main.hero.domain.races.RaceTypes;
+import main.player.domain.PlayerId;
 
 import java.util.UUID;
 
 public class Hero {
 
         private UUID id;
+        private PlayerId playerId;
+
+        private Name name;
+        private RaceTypes race;
+        private ClassTypes heroClass;
 
         private Level level;
         private ExperiencePoints xp;
         private HealthPoints hp;
         private MagicPoints mp;
-
-        private Name name;
 
         private Ability strength;
         private Ability dexterity;
@@ -30,8 +34,6 @@ public class Hero {
         private Ability wisdom;
         private Ability charisma;
 
-        private RaceTypes race;
-        private ClassTypes heroClass;
 
         public Hero(
                     UUID id,

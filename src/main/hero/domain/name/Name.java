@@ -1,7 +1,9 @@
 package main.hero.domain.name;
 
+import main.hero.domain.HeroRepository;
 import main.hero.domain.exceptions.InvalidNameFormatException;
 import main.hero.domain.exceptions.InvalidNameLengthException;
+import main.hero.domain.exceptions.NameAlreadyTakenException;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -10,7 +12,7 @@ public class Name {
 
     private String name;
 
-    public Name(String name) {
+    public Name(String name, HeroRepository repository) {
 
         name = name.trim();
 
@@ -22,7 +24,9 @@ public class Name {
             throw new InvalidNameFormatException();
         }
 
-        //verify in the list that the name is not found twice
+        if (repository.isNameTaken(name)) {
+            throw new NameAlreadyTakenException(name);
+        }
 
         this.name = name;
     }
@@ -32,4 +36,5 @@ public class Name {
         Matcher matcher = pattern.matcher(name);
         return matcher.matches();
     }
+
 }

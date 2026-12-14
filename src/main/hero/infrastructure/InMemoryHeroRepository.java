@@ -2,7 +2,9 @@ package main.hero.infrastructure;
 
 import main.hero.domain.Hero;
 import main.hero.domain.HeroRepository;
+import main.hero.domain.name.Name;
 
+import java.util.Collection;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -26,5 +28,16 @@ public class InMemoryHeroRepository implements HeroRepository {
     public Hero fetchById(UUID id) {
         HeroPersistenceModel model = heroes.get(id.toString());
         return persistenceMapper.toDomain(model);
+    }
+
+    @Override
+    public boolean isNameTaken(String name) {
+        Collection<HeroPersistenceModel> heroModels = heroes.values();
+        for (HeroPersistenceModel model : heroModels) {
+            if (model.name().equalsIgnoreCase(name)) {
+                return true;
+            }
+        }
+        return false;
     }
 }

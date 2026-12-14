@@ -16,7 +16,7 @@ import java.util.UUID;
 
 public class HeroFactory {
 
-        public Hero create(String nameString, int strengthValue, int dexterityValue, int constitutionValue, int intelligenceValue, int wisdomValue, int charismaValue, String raceValue, String heroClassValue) {
+        public Hero create(String nameString, int strengthValue, int dexterityValue, int constitutionValue, int intelligenceValue, int wisdomValue, int charismaValue, String raceValue, String heroClassValue, HeroRepository repository) {
 
                 RaceTypes race = RaceTypes.valueOf(raceValue);
                 ClassTypes heroClass = ClassTypes.valueOf(heroClassValue);
@@ -34,7 +34,7 @@ public class HeroFactory {
 
                 MagicPoints mp = new MagicPoints(magicPoints);
 
-                Name name = new Name(nameString);
+                Name name = new Name(nameString, repository);
 
                 AbilityBuilder abilityBuilder = new AbilityBuilder(strengthValue, dexterityValue, constitutionValue, intelligenceValue, wisdomValue, charismaValue, race);
                 Abilities abilities = abilityBuilder.setUpAbilities();
