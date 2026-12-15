@@ -4,7 +4,6 @@ import Lobby.domain.Lobby;
 import Lobby.domain.LobbyFactory;
 import Lobby.domain.LobbyPlayer;
 import Lobby.domain.LobbyRepository;
-import Lobby.domain.exception.AlreadyInLobbyException;
 
 public class CreateLobbyUseCase {
     private final LobbyRepository lobbyRepository;
@@ -24,9 +23,9 @@ public class CreateLobbyUseCase {
                 command.lobbyId(),
                 command.lobbyCapacity(),
                 command.status(),
-                command.lobbyHost());
+                command.lobbyId());
         lobbyRepository.save(lobby);
-        LobbyPlayer lobbyHost = new LobbyPlayer(command.playerId(), command.playerName(), false);
+        LobbyPlayer lobbyHost = new LobbyPlayer(command.playerId(), command.playerName());
 
         if (lobbyRepository.findWaitingLobbyOf(lobbyHost.id().isPresent())) {
             throw new AlreadyInLobbyException(lobbyHost.id());

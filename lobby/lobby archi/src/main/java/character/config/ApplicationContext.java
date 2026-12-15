@@ -1,4 +1,4 @@
-package main.config;
+package character.config;
 
 
 import org.glassfish.jersey.server.ResourceConfig;
@@ -11,7 +11,7 @@ public class ApplicationContext {
 
     public static ResourceConfig createResourceConfig() {
         ResourceConfig resourceConfig = new ResourceConfig().property(ServerProperties.BV_SEND_ERROR_IN_RESPONSE, true);
-        main.character.HeroInstaller heroInstaller = new main.character.HeroInstaller();
+        character.HeroInstaller heroInstaller = new character.HeroInstaller();
         heroInstaller.install(resourceConfig);
 
 

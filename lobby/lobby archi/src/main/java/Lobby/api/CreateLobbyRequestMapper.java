@@ -7,8 +7,10 @@ public class CreateLobbyRequestMapper {
 
     public CreateLobbyCommand toCommand(String lobbyId, CreateLobbyRequest request) {
         return new CreateLobbyCommand(
-                lobbyId,
-                request.capacity(),
-                request.status());
+            lobbyId,
+            request.capacity(),
+            request.status(),
+            request.playerId(),
+            request.playerName());
     }
 }
